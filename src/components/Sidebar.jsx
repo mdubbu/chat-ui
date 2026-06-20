@@ -6,10 +6,10 @@ function Sidebar() {
     <div className='box'>
       <h1>MY CHAT</h1>
       {/* Matches your class name: firend */}
+      <div className="firend">Hanzala</div>
       <div className="firend">Ubaid</div>
-      <div className="firend">Umair</div>
       <div className="firend">Saif</div>
-      <div className="firend">Yasir</div>
+      <div className="firend">Faheem</div>
     </div>
   );
 }
